@@ -1,0 +1,13 @@
+{
+  "name": "bjktopup",
+  "version": "1.0.0",
+  "description": "Telebirr Automated Game Currency Topup Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "telebirrjs": "^1.2.0"
+  }
+}
